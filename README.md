@@ -36,7 +36,7 @@ The dataset contains transaction-level information, including:
 - Images/
 
 ## Dashboard Preview
-Coming soon.
+![UPI Transaction Dashboard](upi_dashboard.png)
 
 ## Key Insights
 To be documented after finalizing the dashboard analysis.
